@@ -1,6 +1,7 @@
 # QIDMU project state
 
-Saved cleanly at `2026-07-26 17:39:42 +03:00` after the user requested a pause.
+Initial savepoint created at `2026-07-26 17:39:42 +03:00`. Work resumed in
+the same thread with a new launch strategy.
 
 ## Locked decisions
 
@@ -11,7 +12,9 @@ Saved cleanly at `2026-07-26 17:39:42 +03:00` after the user requested a pause.
 - English line: **Ahead, made real.**
 - Arabic line: **نصنع ما يأتي، الآن.**
 - Positioning: an AI-native systems company that designs, builds, and operates digital products, cloud systems, agentic operations, and digital businesses.
-- Operating idea: human intent × agentic execution = one accountable intelligence.
+- Governance: human and artificial intelligence are distinct, non-hierarchical
+  decision partners inside one shared core. A specialized agent network executes
+  beneath that core. QIDMU remains the single accountable company.
 - Palette: Obsidian `#08090B`, Limestone `#F1EFE8`, Signal `#D9FF43`, Clay `#A74C2A`.
 
 ## Completed
@@ -24,19 +27,23 @@ Saved cleanly at `2026-07-26 17:39:42 +03:00` after the user requested a pause.
 - Removed the starter preview and unused starter dependency.
 - Lint passed.
 - Production build passed with `vinext build`.
+- Launch strategy changed to **Stealth → One Big Bang**.
+- Public copy was revised around dual-intelligence governance.
+- `LAUNCH_STRATEGY.md` records the launch gates and dual-key authority model.
+- A QIDMU project was created and linked inside Sites. It has no saved version
+  or deployment yet.
 
 ## Resume point
 
-1. Start a fresh local preview server. The previous server was intentionally stopped before sleep; it had stale hot-reload state after the large replacement, while the clean production build passed.
-2. Inspect the refreshed page, switch to Arabic, and confirm the Ugaritic local font and responsive layout.
-3. Make only any final visual corrections revealed by that inspection.
-4. Create the Sites project once and persist its opaque `project_id` in `.openai/hosting.json`.
-5. Commit the exact final source state, push it with the temporary Sites credential, save a version, and deploy.
-6. Open the production URL and hand off the link, name rationale, identity summary, and generated source imagery.
+1. Start a fresh local preview server.
+2. Complete the social preview and final build.
+3. Commit and push the exact release-candidate source.
+4. Save a Sites version **without deploying it**.
+5. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
 
 ## Not yet done
 
-- No Sites project has been created.
-- Nothing has been pushed or published.
+- No Sites version has been saved yet.
+- Nothing has been deployed or published.
 - No domain has been purchased.
 - The `qidmu.com` check appeared unregistered at the time of research, but this is neither a reservation nor legal trademark clearance.

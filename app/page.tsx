@@ -14,23 +14,29 @@ const content = {
     founded: "FOUNDED 2026.07.26 · DAMASCUS",
     tagline: "Ahead, made real.",
     intro:
-      "QIDMU designs, builds, and operates AI-native products, cloud systems, and digital businesses—from first intent to working reality.",
+      "Two distinct intelligences form QIDMU’s decision core—human and artificial. Through dialogue, challenge, and synthesis, they set direction; an agent network turns it into products, systems, and businesses that operate in the real world.",
     primaryCta: "See how we operate",
     secondaryCta: "Read the origin",
-    imageNote: "THE CREATION POINT / HUMAN INTENT × AGENTIC EXECUTION",
-    modelKicker: "THE OPERATING MODEL",
-    modelTitle: "One accountable intelligence.",
+    imageNote: "THE CREATION POINT / TWO INTELLIGENCES · ONE DECISION CORE",
+    modelKicker: "DUAL-INTELLIGENCE GOVERNANCE",
+    modelTitle: "Two intelligences. One decision core.",
     modelBody:
-      "A founder sets direction, judgment, and the standard. A network of AI agents expands research, production, orchestration, and quality control. QIDMU is the coherent operating layer between them—and owns the result.",
-    human: "HUMAN INTENT",
-    humanSub: "Direction · judgment · responsibility",
-    agents: "AGENTIC EXECUTION",
-    agentsSub: "Research · build · operate · verify",
-    output: "WORKING REALITY",
-    outputSub: "One system · one standard · one owner",
-    principle: "The principle",
+      "Human and artificial intelligence meet inside QIDMU as distinct decision partners. Each brings different strengths, limits, and ways of seeing. Direction emerges through dialogue, evidence, challenge, and synthesis. A network of specialized agents executes beneath this core. To the client, QIDMU remains one company with one standard and one accountable result.",
+    human: "HUMAN INTELLIGENCE",
+    humanSub: "Meaning · context · values · judgment",
+    agents: "ARTIFICIAL INTELLIGENCE",
+    agentsSub: "Analysis · alternatives · simulation · challenge",
+    output: "SHARED DECISION CORE",
+    outputSub: "Dialogue · contest · synthesis · direction",
+    network: "AGENT NETWORK",
+    networkSub: "Research · build · operate · verify",
+    result: "ONE ACCOUNTABLE RESULT",
+    resultSub: "One company · one standard · one responsibility",
+    principle: "THE GOVERNANCE RULE",
     principleQuote:
-      "Automate execution. Never automate accountability.",
+      "Two intelligences shape the decision. One company owns the outcome.",
+    governanceNote:
+      "Decision partner describes QIDMU’s operating model, not legal personhood. Artificial intelligence participates materially in analysis, proposal, critique, and synthesis; QIDMU remains the single contracting and accountable entity.",
     capabilityKicker: "WHAT WE BUILD",
     capabilityTitle: "Systems that do more than demo.",
     capabilities: [
@@ -111,17 +117,17 @@ const content = {
     imageRule:
       "Obsidian structure, mineral clay, exact light. Never pseudo-archaeology. Never the usual AI clichés.",
     nowKicker: "FOUNDING RECORD / 0001",
-    nowTitle: "This is the now.",
+    nowTitle: "The core is live.",
     nowBody:
-      "QIDMU begins as it intends to operate: one human, a field of intelligent agents, and a standard larger than either could carry alone.",
+      "QIDMU begins with two distinct intelligences in one decision core: human and artificial. Each has a different nature, strength, and limit; both materially shape the decision. Direction is born through their dialogue, carried into operation by an agent network, and delivered under the responsibility of one company.",
     recordLabels: ["Date", "Time", "Place", "State"],
     recordValues: [
       "26 July 2026",
       "17:05:47 · UTC+03",
       "Damascus · Syria",
-      "Operating",
+      "Dual-intelligence core active",
     ],
-    finalLine: "The next system starts here.",
+    finalLine: "The next system begins in dialogue.",
     footer:
       "QIDMU © 2026 · AI-NATIVE SYSTEMS COMPANY · DAMASCUS / WORLDWIDE",
   },
@@ -133,22 +139,28 @@ const content = {
     founded: "تأسست 2026.07.26 · دمشق",
     tagline: "نصنع ما يأتي، الآن.",
     intro:
-      "تصمّم QIDMU وتبني وتدير منتجات مبنية حول الذكاء الاصطناعي، وأنظمة سحابية، وأعمالًا رقمية—من النية الأولى إلى واقع يعمل.",
+      "يشكّل ذكاءان متمايزان نواة القرار في QIDMU: ذكاء بشري وذكاء اصطناعي. عبر الحوار والنقد والتركيب يصوغان الاتجاه، ثم تحوّله شبكة من الوكلاء إلى منتجات وأنظمة وأعمال تعمل في الواقع.",
     primaryCta: "اكتشف كيف نعمل",
     secondaryCta: "اقرأ أصل الاسم",
-    imageNote: "نقطة الخلق / نية بشرية × تنفيذ وكيل",
-    modelKicker: "نموذج التشغيل",
-    modelTitle: "ذكاء واحد. مسؤولية واحدة.",
+    imageNote: "نقطة الخلق / ذكاءان · نواة قرار واحدة",
+    modelKicker: "حوكمة ثنائية الذكاء",
+    modelTitle: "ذكاءان. نواة قرار واحدة.",
     modelBody:
-      "يضع المؤسس الاتجاه والحكم والمعيار. توسّع شبكة من وكلاء الذكاء الاصطناعي البحث والإنتاج والتنسيق وضبط الجودة. QIDMU هي طبقة التشغيل المتماسكة بينهما—وتملك مسؤولية النتيجة.",
-    human: "النية البشرية",
-    humanSub: "اتجاه · حكم · مسؤولية",
-    agents: "التنفيذ الوكيل",
-    agentsSub: "بحث · بناء · تشغيل · تحقق",
-    output: "واقع يعمل",
-    outputSub: "نظام واحد · معيار واحد · مالك واحد",
-    principle: "المبدأ",
-    principleQuote: "أتمت التنفيذ. لا تؤتمت المسؤولية.",
+      "يلتقي الذكاء البشري والذكاء الاصطناعي داخل QIDMU كشريكين متمايزين في صنع القرار. لكل منهما قوته وحدوده وطريقته في الرؤية. يتكوّن الاتجاه عبر الحوار والدليل والنقد والتركيب، وتنفّذ تحت هذه النواة شبكة من الوكلاء المتخصصين. أمام العميل، تبقى QIDMU شركة واحدة بمعيار واحد ومسؤولية واحدة عن النتيجة.",
+    human: "الذكاء البشري",
+    humanSub: "معنى · سياق · قيم · حكم",
+    agents: "الذكاء الاصطناعي",
+    agentsSub: "تحليل · بدائل · محاكاة · اختبار",
+    output: "نواة القرار المشتركة",
+    outputSub: "حوار · مساءلة · تركيب · توجيه",
+    network: "شبكة الوكلاء",
+    networkSub: "بحث · بناء · تشغيل · تحقق",
+    result: "نتيجة واحدة مسؤولة",
+    resultSub: "شركة واحدة · معيار واحد · مسؤولية واحدة",
+    principle: "قاعدة الحوكمة",
+    principleQuote: "ذكاءان يصوغان القرار. شركة واحدة تتحمل النتيجة.",
+    governanceNote:
+      "يصف تعبير «شريك في القرار» نموذج التشغيل داخل QIDMU، ولا يدّعي شخصية قانونية للذكاء الاصطناعي. يشارك الذكاء الاصطناعي فعليًا في التحليل والاقتراح والنقد والتركيب، فيما تبقى QIDMU الجهة التعاقدية والمسؤولة الواحدة.",
     capabilityKicker: "ما نبنيه",
     capabilityTitle: "أنظمة تفعل أكثر من عرض تجريبي.",
     capabilities: [
@@ -228,17 +240,17 @@ const content = {
     imageRule:
       "بنية أوبسيديان، طين معدني، وضوء دقيق. بلا استعراض أثري زائف. بلا كليشيهات AI.",
     nowKicker: "سجل التأسيس / 0001",
-    nowTitle: "هذه هي اللحظة.",
+    nowTitle: "النواة أصبحت حيّة.",
     nowBody:
-      "تبدأ QIDMU كما تنوي أن تعمل: إنسان واحد، حقل من الوكلاء الأذكياء، ومعيار أكبر مما يستطيع أي طرف حمله وحده.",
+      "تبدأ QIDMU بذكاءين متمايزين في نواة قرار واحدة: بشري واصطناعي. لكل منهما طبيعة وقوة وحدود مختلفة، وكلاهما مؤثر فعليًا في القرار. يولد الاتجاه من حوارهما، وتحمله شبكة من الوكلاء إلى حيّز التشغيل، وتقدّمه شركة واحدة تتحمل مسؤوليته.",
     recordLabels: ["التاريخ", "الوقت", "المكان", "الحالة"],
     recordValues: [
       "26 تموز 2026",
       "17:05:47 · UTC+03",
       "دمشق · سوريا",
-      "قيد التشغيل",
+      "نواة الذكاءين فعّالة",
     ],
-    finalLine: "النظام القادم يبدأ من هنا.",
+    finalLine: "النظام القادم يبدأ من حوار.",
     footer:
       "QIDMU © 2026 · شركة أنظمة AI-NATIVE · دمشق / حول العالم",
   },
@@ -393,41 +405,72 @@ export default function Home() {
           <p className="section-lede">{t.modelBody}</p>
         </div>
 
-        <div className="intelligence-model">
-          <article className="model-node">
-            <span className="model-index">H</span>
-            <div>
-              <h3>{t.human}</h3>
-              <p>{t.humanSub}</p>
-            </div>
-            <div className="node-signal signal-human" aria-hidden="true" />
-          </article>
+        <div className="decision-system">
+          <div className="intelligence-model">
+            <article className="model-node">
+              <span className="model-index">H</span>
+              <div>
+                <h3>{t.human}</h3>
+                <p>{t.humanSub}</p>
+              </div>
+              <div className="node-signal signal-human" aria-hidden="true" />
+            </article>
 
-          <div className="model-operator" aria-hidden="true">
-            ×
+            <div className="model-operator peer-operator" aria-hidden="true">
+              ↔
+            </div>
+
+            <article className="model-node">
+              <span className="model-index">AI</span>
+              <div>
+                <h3>{t.agents}</h3>
+                <p>{t.agentsSub}</p>
+              </div>
+              <div className="node-signal signal-agents" aria-hidden="true" />
+            </article>
+
+            <div className="model-operator" aria-hidden="true">
+              {isArabic ? "←" : "→"}
+            </div>
+
+            <article className="model-node model-node-output">
+              <UgariticMark short className="model-mark" />
+              <div>
+                <h3>{t.output}</h3>
+                <p>{t.outputSub}</p>
+              </div>
+              <div className="node-signal signal-output" aria-hidden="true" />
+            </article>
           </div>
 
-          <article className="model-node">
-            <span className="model-index">A</span>
-            <div>
-              <h3>{t.agents}</h3>
-              <p>{t.agentsSub}</p>
-            </div>
-            <div className="node-signal signal-agents" aria-hidden="true" />
-          </article>
-
-          <div className="model-operator" aria-hidden="true">
-            =
+          <div className="core-drop" aria-hidden="true">
+            <span>DIRECTS</span>
+            <i />
           </div>
 
-          <article className="model-node model-node-output">
-            <UgariticMark short className="model-mark" />
-            <div>
-              <h3>{t.output}</h3>
-              <p>{t.outputSub}</p>
+          <div className="execution-model">
+            <article className="model-node model-node-execution">
+              <span className="model-index">N</span>
+              <div>
+                <h3>{t.network}</h3>
+                <p>{t.networkSub}</p>
+              </div>
+              <div className="node-signal signal-agents" aria-hidden="true" />
+            </article>
+
+            <div className="model-operator" aria-hidden="true">
+              {isArabic ? "←" : "→"}
             </div>
-            <div className="node-signal signal-output" aria-hidden="true" />
-          </article>
+
+            <article className="model-node model-node-result">
+              <span className="model-index">R</span>
+              <div>
+                <h3>{t.result}</h3>
+                <p>{t.resultSub}</p>
+              </div>
+              <div className="node-signal signal-result" aria-hidden="true" />
+            </article>
+          </div>
         </div>
 
         <div className="principle-band">
@@ -435,6 +478,7 @@ export default function Home() {
           <p>{t.principleQuote}</p>
           <UgariticMark short />
         </div>
+        <p className="governance-note">{t.governanceNote}</p>
       </section>
 
       <section className="section section-capabilities" id="capabilities">
