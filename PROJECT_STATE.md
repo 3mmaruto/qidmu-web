@@ -30,20 +30,22 @@ the same thread with a new launch strategy.
 - Launch strategy changed to **Stealth → One Big Bang**.
 - Public copy was revised around dual-intelligence governance.
 - `LAUNCH_STRATEGY.md` records the launch gates and dual-key authority model.
-- A QIDMU project was created and linked inside Sites. It has no saved version
-  or deployment yet.
+- A QIDMU project was created and linked inside Sites. It has no deployment.
+- Sites version **1** was saved from release commit
+  `0164d47dd3510f40d70e41351ca255482a3b40f2`. It was intentionally not
+  deployed.
+- `DIGITAL_PRESENCE.md` records the preliminary domain and handle map.
 
 ## Resume point
 
 1. Start a fresh local preview server.
 2. Complete the social preview and final build.
-3. Commit and push the exact release-candidate source.
-4. Save a Sites version **without deploying it**.
-5. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
+3. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
+4. Acquire the domain and canonical handles with the founder present.
+5. Add the first proof-of-capability before freezing the public launch build.
 
 ## Not yet done
 
-- No Sites version has been saved yet.
 - Nothing has been deployed or published.
 - No domain has been purchased.
 - The `qidmu.com` check appeared unregistered at the time of research, but this is neither a reservation nor legal trademark clearance.
