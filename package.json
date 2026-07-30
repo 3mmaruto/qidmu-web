@@ -11,6 +11,7 @@
     "start": "vinext start",
     "test": "npm run build",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+    "brand:vectors": "node scripts/generate-brand-vectors.mjs",
     "db:generate": "drizzle-kit generate"
   },
   "dependencies": {

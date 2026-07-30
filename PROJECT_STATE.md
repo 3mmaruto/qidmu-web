@@ -1,14 +1,15 @@
 # QIDMU project state
 
-Initial savepoint created at `2026-07-26 17:39:42 +03:00`. Work resumed in
-the same thread with a new launch strategy.
+Initial savepoint created at `2026-07-26 17:39:42 +03:00`. Build 02 resumed in
+the same project as an enterprise-style multi-page presence.
 
 ## Locked decisions
 
 - Brand name: **QIDMU**
 - Ugaritic origin seal: **𐎖𐎄𐎎**
 - Monogram: **𐎖**
-- Brand pronunciation: `QID·MU / قِد·مو`
+- Brand pronunciation: `QID·MU / قِد·مو`. This is the company’s contemporary
+  vocalized form, not a claim of one certain ancient Ugaritic pronunciation.
 - English line: **Ahead, made real.**
 - Arabic line: **نصنع ما يأتي، الآن.**
 - Positioning: an AI-native systems company that designs, builds, and operates digital products, cloud systems, agentic operations, and digital businesses.
@@ -22,11 +23,27 @@ the same thread with a new launch strategy.
 - Cross-civilization naming research and preliminary collision screening.
 - Selected QIDMU for its Ugaritic/Syrian origin, semantic link to east/front/before, exact symbol system, and low observed commercial crowding.
 - Created and inspected two original brand images.
-- Built the full bilingual English/Arabic one-page company site.
-- Included the official company narrative, operating model, capabilities, method, name origin, identity center, visual rules, and founding record.
+- Replaced the one-page site with six substantive routes under a persistent
+  side-navigation shell: overview, company, systems, origin, identity, and docs.
+- Preserved the first two generated images as the primary home and origin
+  artworks. The social image remains an Open Graph asset.
+- Added a new east-horizon visual interpretation for the sourced origin page.
+- Added visible institutional and academic references for the Ugarit narrative,
+  with documented fact separated from QIDMU’s contemporary interpretation.
+- Corrected the naming claim: `𐎖𐎄𐎎` securely records Q-D-M and the meaning
+  east; `QIDMU` is the modern company form because ancient vowels are
+  reconstructed.
+- Elevated `𐎖𐎄𐎎` into the full **Origin Seal** and `𐎖` into the compact
+  **Monogram**.
+- Generated six portable outlined SVG assets in obsidian, limestone, and signal
+  variants directly from the bundled Ugaritic font.
+- Added a conditional stealth/public indexing switch, structured data, robots,
+  and sitemap foundations.
+- Added a GitHub Actions CI workflow for Node 22, lint, and production build.
+- Added `ARCHITECTURE.md` and `GITHUB_HANDOFF.md`.
 - Removed the starter preview and unused starter dependency.
-- Lint passed.
-- Production build passed with `vinext build`.
+- Build 02 lint passed.
+- Build 02 production build passed with `vinext build`.
 - Launch strategy changed to **Stealth → One Big Bang**.
 - Public copy was revised around dual-intelligence governance.
 - `LAUNCH_STRATEGY.md` records the launch gates and dual-key authority model.
@@ -38,14 +55,16 @@ the same thread with a new launch strategy.
 
 ## Resume point
 
-1. Start a fresh local preview server.
-2. Complete the social preview and final build.
-3. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
-4. Acquire the domain and canonical handles with the founder present.
-5. Add the first proof-of-capability before freezing the public launch build.
+1. Commit Build 02 and save it as Sites version 2 without deployment.
+2. Run the separate GitHub bootstrap task in `GITHUB_HANDOFF.md`.
+3. Confirm the private `3mmaruto/qidmu-web` remote and its first CI run.
+4. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
+5. Acquire the domain and canonical handles with the founder present.
+6. Add the first proof of capability before freezing the public launch build.
 
 ## Not yet done
 
 - Nothing has been deployed or published.
+- No public GitHub repository exists for QIDMU.
 - No domain has been purchased.
 - The `qidmu.com` check appeared unregistered at the time of research, but this is neither a reservation nor legal trademark clearance.

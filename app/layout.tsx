@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { headers } from "next/headers";
+import { LanguageProvider } from "./components/language";
+import { SiteShell } from "./components/site-shell";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -12,6 +14,9 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
+
+const description =
+  "QIDMU is an AI-native systems company directed by a dual-intelligence decision core.";
 
 export async function generateMetadata(): Promise<Metadata> {
   const requestHeaders = await headers();
@@ -25,20 +30,26 @@ export async function generateMetadata(): Promise<Metadata> {
       ? "http"
       : "https");
   const origin = `${protocol}://${host}`;
-  const socialImage = `${origin}/og.png`;
+  const isPublic = process.env.NEXT_PUBLIC_SITE_STAGE === "public";
 
   return {
-    title: "QIDMU — Ahead, made real.",
-    description:
-      "QIDMU is an AI-native systems company led by a dual-intelligence decision core.",
+    metadataBase: new URL(origin),
+    title: {
+      default: "QIDMU — Ahead, made real.",
+      template: "%s — QIDMU",
+    },
+    description,
     applicationName: "QIDMU",
     keywords: [
-      "AI-native products",
-      "agentic systems",
+      "AI-native systems",
+      "agentic operations",
       "cloud systems",
-      "digital business",
-      "GCP",
+      "digital products",
+      "business architecture",
     ],
+    robots: isPublic
+      ? { index: true, follow: true }
+      : { index: false, follow: false, noarchive: true },
     openGraph: {
       title: "QIDMU — Ahead, made real.",
       description:
@@ -48,7 +59,7 @@ export async function generateMetadata(): Promise<Metadata> {
       url: origin,
       images: [
         {
-          url: socialImage,
+          url: "/og.png",
           width: 1676,
           height: 943,
           alt: "QIDMU — Ahead, made real.",
@@ -60,7 +71,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: "QIDMU — Ahead, made real.",
       description:
         "Human and artificial intelligence direct an agent network that builds and operates real systems.",
-      images: [socialImage],
+      images: ["/og.png"],
     },
   };
 }
@@ -70,10 +81,44 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const isPublic = process.env.NEXT_PUBLIC_SITE_STAGE === "public";
+  const structuredData = isPublic
+    ? {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://qidmu.com/#organization",
+            name: "QIDMU",
+            url: "https://qidmu.com",
+            description,
+            foundingDate: "2026-07-26",
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://qidmu.com/#website",
+            name: "QIDMU",
+            url: "https://qidmu.com",
+            publisher: { "@id": "https://qidmu.com/#organization" },
+          },
+        ],
+      }
+    : null;
+
   return (
-    <html lang="en">
+    <html lang="en" dir="ltr" suppressHydrationWarning>
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
+        {structuredData ? (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+            }}
+          />
+        ) : null}
+        <LanguageProvider>
+          <SiteShell>{children}</SiteShell>
+        </LanguageProvider>
       </body>
     </html>
   );
