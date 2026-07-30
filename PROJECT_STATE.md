@@ -51,16 +51,18 @@ the same project as an enterprise-style multi-page presence.
 - Sites version **1** was saved from release commit
   `0164d47dd3510f40d70e41351ca255482a3b40f2`. It was intentionally not
   deployed.
+- Sites version **2** was saved from Build 02 commit
+  `c7b822d6cdb4090d3158a2bc27739c6f04758f11`. It was intentionally not
+  deployed.
 - `DIGITAL_PRESENCE.md` records the preliminary domain and handle map.
 
 ## Resume point
 
-1. Commit Build 02 and save it as Sites version 2 without deployment.
-2. Run the separate GitHub bootstrap task in `GITHUB_HANDOFF.md`.
-3. Confirm the private `3mmaruto/qidmu-web` remote and its first CI run.
-4. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
-5. Acquire the domain and canonical handles with the founder present.
-6. Add the first proof of capability before freezing the public launch build.
+1. Run the separate GitHub bootstrap task in `GITHUB_HANDOFF.md`.
+2. Confirm the private `3mmaruto/qidmu-web` remote and its first CI run.
+3. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
+4. Acquire the domain and canonical handles with the founder present.
+5. Add the first proof of capability before freezing the public launch build.
 
 ## Not yet done
 
