@@ -1,9 +1,27 @@
 # GitHub bootstrap handoff
 
-Status: ready after the current site cycle is committed  
+Status: blocked only on GitHub private-repository eligibility  
 Target owner: `3mmaruto`  
 Target repository: `qidmu-web`  
 Visibility: private
+
+## Current external blocker
+
+The bootstrap task attempted creation on 2026-07-30. GitHub recognized the
+connected account as `3mmaruto`, confirmed that `3mmaruto/qidmu-web` did not
+exist, but offered only **Public** visibility because private-repository
+services are restricted on this account under GitHub trade controls.
+
+The repository was intentionally **not created**. Making the founding source
+public would violate the stealth decision.
+
+Resume only after one of these is true:
+
+1. GitHub Support removes the restriction after an appeal or account review; or
+2. the founder explicitly supplies an eligible GitHub account or organization
+   that may own a private repository.
+
+Do not substitute a public repository.
 
 ## Decisions
 

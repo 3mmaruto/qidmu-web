@@ -41,6 +41,11 @@ the same project as an enterprise-style multi-page presence.
   and sitemap foundations.
 - Added a GitHub Actions CI workflow for Node 22, lint, and production build.
 - Added `ARCHITECTURE.md` and `GITHUB_HANDOFF.md`.
+- Dispatched a separate Codex bootstrap task against the shared workspace.
+  GitHub confirmed the connected account `3mmaruto` and that `qidmu-web` was
+  unused, but the account could create only public repositories because private
+  services were trade-restricted. No repository was created, no remote was
+  added, and no source was exposed.
 - Removed the starter preview and unused starter dependency.
 - Build 02 lint passed.
 - Build 02 production build passed with `vinext build`.
@@ -58,8 +63,10 @@ the same project as an enterprise-style multi-page presence.
 
 ## Resume point
 
-1. Run the separate GitHub bootstrap task in `GITHUB_HANDOFF.md`.
-2. Confirm the private `3mmaruto/qidmu-web` remote and its first CI run.
+1. Resolve the GitHub private-repository restriction through GitHub Support, or
+   choose an eligible private owner/organization.
+2. Resume the bootstrap task in `GITHUB_HANDOFF.md`; confirm the private remote
+   and its first CI run.
 3. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
 4. Acquire the domain and canonical handles with the founder present.
 5. Add the first proof of capability before freezing the public launch build.
