@@ -3,6 +3,8 @@ export const siteRoutes = [
   "/company",
   "/systems",
   "/origin",
+  "/work",
+  "/work/qidmu-founding-system",
   "/identity",
   "/docs",
 ] as const;

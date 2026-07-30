@@ -14,7 +14,7 @@ const english = {
   secondary: "Read the origin",
   imageNote: "THE CREATION POINT / TWO INTELLIGENCES · ONE DECISION CORE",
   record: ["Founded", "State", "Direction"],
-  values: ["26 July 2026", "Private build / 02", "East → Ahead"],
+  values: ["26 July 2026", "Launch build / 03", "East → Ahead"],
   portalKicker: "A presence with depth",
   portalTitle: "One company. Multiple layers of proof.",
   portalBody:
@@ -52,6 +52,16 @@ const english = {
   artificialBody: "Analysis · alternatives · simulation · challenge",
   core: "Shared decision core",
   coreBody: "Dialogue · contest · synthesis · direction",
+  proofKicker: "Evidence / Proof 0001",
+  proofTitle: "The company was the first system.",
+  proofBody:
+    "QIDMU applied its operating model to its own formation. The record exposes the decisions, artifacts, release controls, and limits of the proof—without inventing a client outcome.",
+  proofMetrics: [
+    ["08", "Founding commits"],
+    ["02", "Saved releases"],
+    ["00", "Website deployments"],
+  ],
+  proofLink: "Inspect the founding proof",
   finalKicker: "Founding record / 0001",
   finalTitle: "The core is live.",
   finalBody:
@@ -68,7 +78,7 @@ const arabic = {
   secondary: "اقرأ أصل الاسم",
   imageNote: "نقطة الخلق / ذكاءان · نواة قرار واحدة",
   record: ["التأسيس", "الحالة", "الاتجاه"],
-  values: ["26 تموز 2026", "نسخة خاصة / 02", "الشرق ← الأمام"],
+  values: ["26 تموز 2026", "نسخة إطلاق / 03", "الشرق ← الأمام"],
   portalKicker: "حضور له عمق",
   portalTitle: "شركة واحدة. طبقات متعددة من الدليل.",
   portalBody:
@@ -106,6 +116,16 @@ const arabic = {
   artificialBody: "التحليل · البدائل · المحاكاة · الاختبار",
   core: "نواة القرار المشتركة",
   coreBody: "الحوار · المساءلة · التركيب · الاتجاه",
+  proofKicker: "الدليل / 0001",
+  proofTitle: "كانت الشركة أول نظام.",
+  proofBody:
+    "طبّقت QIDMU نموذج تشغيلها على تأسيسها. يكشف السجل القرارات والمخرجات وضوابط الإصدار وحدود الدليل، من دون اختلاق نتيجة لعميل.",
+  proofMetrics: [
+    ["08", "commits تأسيسية"],
+    ["02", "إصداران محفوظان"],
+    ["00", "نشر للموقع"],
+  ],
+  proofLink: "افحص دليل التأسيس",
   finalKicker: "سجل التأسيس / 0001",
   finalTitle: "النواة حيّة.",
   finalBody:
@@ -227,6 +247,28 @@ export function HomeView() {
         </div>
       </section>
 
+      <section className="home-proof-feature">
+        <div className="home-proof-seal ugaritic" aria-hidden="true">
+          𐎖𐎄𐎎
+        </div>
+        <div className="home-proof-copy">
+          <PageEyebrow index="P1">{copy.proofKicker}</PageEyebrow>
+          <h2>{copy.proofTitle}</h2>
+          <p>{copy.proofBody}</p>
+          <ArrowLink href="/work/qidmu-founding-system">
+            {copy.proofLink}
+          </ArrowLink>
+        </div>
+        <dl className="home-proof-metrics">
+          {copy.proofMetrics.map(([value, label]) => (
+            <div key={label}>
+              <dt>{value}</dt>
+              <dd>{label}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
       <section className="founding-callout">
         <div className="founding-watermark ugaritic" aria-hidden="true">
           𐎖
@@ -234,7 +276,7 @@ export function HomeView() {
         <PageEyebrow index="0001">{copy.finalKicker}</PageEyebrow>
         <h2>{copy.finalTitle}</h2>
         <p>{copy.finalBody}</p>
-        <ArrowLink href="/company">{copy.finalLink}</ArrowLink>
+        <ArrowLink href="/work/qidmu-founding-system">{copy.finalLink}</ArrowLink>
       </section>
     </div>
   );

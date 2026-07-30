@@ -8,7 +8,7 @@ const english = {
   title: "What QIDMU means—operationally.",
   lede:
     "A compact, versioned reference for the terms, rules, and delivery model behind the company. The public site tells the story; this page keeps the definitions exact.",
-  version: "Reference 0.2",
+  version: "Reference 0.3",
   reviewed: "Reviewed 30 July 2026",
   status: "Founding build",
   toc: "On this page",
@@ -81,9 +81,9 @@ const english = {
     },
     release: {
       kicker: "05 / Release state",
-      title: "Private now. Public by one deliberate switch.",
+      title: "The website is held. Source visibility is disclosed.",
       body:
-        "The current site is a private build: no public deployment and no indexing. A preview, if needed, must be access-controlled and marked noindex. Public launch begins only after identity clearance, domain ownership, security and accessibility review, legal readiness, and launch content are complete.",
+        "The current website has no deployment and no indexing. The GitHub source repository is temporarily public by founder-authorized exception, so its code and identity must be treated as exposed. A website preview, if needed, must be access-controlled and marked noindex. Public website launch begins only after identity clearance, domain ownership, security and accessibility review, legal readiness, and launch content are complete.",
       states: [
         ["LOCAL", "Build and verify in the shared workspace."],
         ["PREVIEW", "Protected review; no indexing; no announcement."],
@@ -99,7 +99,7 @@ const arabic = {
   title: "ماذا تعني QIDMU—تشغيليًا.",
   lede:
     "مرجع مختصر ومُرقّم للمصطلحات والقواعد ونموذج التسليم خلف الشركة. يروي الموقع القصة، بينما تحفظ هذه الصفحة التعريفات بدقة.",
-  version: "المرجع 0.2",
+  version: "المرجع 0.3",
   reviewed: "رُوجع في 30 تموز 2026",
   status: "نسخة التأسيس",
   toc: "في هذه الصفحة",
@@ -172,9 +172,9 @@ const arabic = {
     },
     release: {
       kicker: "05 / حالة الإصدار",
-      title: "خاصة الآن. عامة بمفتاح واحد مقصود.",
+      title: "الموقع محتفظ به. ظهور المصدر مُفصح عنه.",
       body:
-        "الموقع الحالي نسخة خاصة: لا نشر عام ولا فهرسة. إذا احتجنا Preview فيجب أن يكون محميًا وموسومًا noindex. لا يبدأ الإطلاق العام إلا بعد حسم الهوية والدومين ومراجعة الأمان والإتاحة والجاهزية القانونية ومحتوى الإطلاق.",
+        "لا يملك الموقع الحالي أي نشر أو فهرسة. مستودع GitHub عام مؤقتًا باستثناء وافق عليه المؤسس، ولذلك يُعامل الكود والهوية كمواد ظاهرة. إذا احتجنا Preview للموقع فيجب أن يكون محميًا وموسومًا noindex. لا يبدأ إطلاق الموقع العام إلا بعد حسم الهوية والدومين ومراجعة الأمان والإتاحة والجاهزية القانونية ومحتوى الإطلاق.",
       states: [
         ["LOCAL", "نبني ونتحقق داخل مساحة العمل المشتركة."],
         ["PREVIEW", "مراجعة محمية؛ بلا فهرسة أو إعلان."],

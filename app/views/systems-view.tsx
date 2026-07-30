@@ -92,7 +92,7 @@ const english = {
     },
   ],
   proof: "A demo can suggest possibility. Operation proves value.",
-  next: "Open the company reference",
+  next: "Inspect Proof 0001",
 };
 
 const arabic = {
@@ -183,7 +183,7 @@ const arabic = {
     },
   ],
   proof: "العرض التجريبي يلمّح إلى الإمكان. التشغيل يثبت القيمة.",
-  next: "افتح مرجع الشركة",
+  next: "افحص الدليل 0001",
 };
 
 export function SystemsView() {
@@ -260,7 +260,7 @@ export function SystemsView() {
         </div>
         <blockquote className="proof-line">{copy.proof}</blockquote>
         <div className="section-next-link">
-          <ArrowLink href="/docs">{copy.next}</ArrowLink>
+          <ArrowLink href="/work/qidmu-founding-system">{copy.next}</ArrowLink>
         </div>
       </section>
     </div>

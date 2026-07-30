@@ -1,7 +1,7 @@
 # QIDMU digital architecture
 
-Status: private founding build  
-Revision: 0.2  
+Status: unpublished website build; source repository temporarily public
+Revision: 0.3
 Reviewed: 2026-07-30
 
 ## Principle
@@ -22,12 +22,13 @@ genuinely independent product, runtime, audience, or publishing system.
 | `/company` | Definition and governance | Decision core and accountability |
 | `/systems` | Capability and delivery | Product, agents, cloud, business stack |
 | `/origin` | Historical and linguistic origin | Visible sources and fact/interpretation split |
+| `/work` | Evidence archive | Proof standard and indexed records |
+| `/work/qidmu-founding-system` | Proof 0001 | Founding decisions, verified artifacts, release controls, and claim boundaries |
 | `/identity` | Visual and verbal system | Wordmark, origin seal, monogram, palette, images |
 | `/docs` | Living reference | Definitions, operating model, gates, release state |
 
 Future routes are created only with substantive content:
 
-- `/work` after the first approved proof of capability
 - `/insights` after a repeatable editorial cadence exists
 - `/contact` after official email and intake operations exist
 - `/legal/*` before public collection of data or commercial transactions
@@ -86,6 +87,8 @@ The current build establishes:
 - visible sources for historical claims
 - `Organization` and `WebSite` structured data at public stage
 - `Article` data for `/origin`
+- `CollectionPage` data for `/work` and `Article` plus `BreadcrumbList` for
+  Proof 0001 at public stage
 - `TechArticle` data for `/docs`
 - conditional robots and sitemap behavior
 - descriptive image alternatives near relevant text
@@ -120,7 +123,7 @@ References:
 
 Three states are recognized:
 
-1. `local` — no deployment; `noindex`; empty sitemap.
+1. `local` — no website deployment; `noindex`; empty sitemap.
 2. `preview` — access-protected review; still `noindex`; no announcement.
 3. `public` — owned canonical domain; indexable metadata; sitemap; launch.
 
@@ -152,6 +155,8 @@ them.
 
 - App runtime: Next-compatible Vinext build on the Sites/Cloudflare foundation.
 - GitHub: source of truth, review, history, and CI.
+- Current GitHub visibility: public temporary exception; this is public source
+  exposure even while the website remains undeployed.
 - Sites: private release candidates and, only when authorized, hosting.
 - GCP: operating services, data, and AI workloads when business requirements
   justify them.
