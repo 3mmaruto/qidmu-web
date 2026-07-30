@@ -1,27 +1,26 @@
 # GitHub bootstrap handoff
 
-Status: blocked only on GitHub private-repository eligibility  
-Target owner: `3mmaruto`  
-Target repository: `qidmu-web`  
-Visibility: private
+Status: bootstrap authorized with temporary public visibility
+Target owner: `3mmaruto`
+Target repository: `qidmu-web`
+Target visibility: private
+Current visibility: public (founder-authorized temporary exception)
 
-## Current external blocker
+## Temporary visibility exception
 
-The bootstrap task attempted creation on 2026-07-30. GitHub recognized the
-connected account as `3mmaruto`, confirmed that `3mmaruto/qidmu-web` did not
-exist, but offered only **Public** visibility because private-repository
-services are restricted on this account under GitHub trade controls.
+On 2026-07-30, GitHub recognized the connected account as `3mmaruto` but
+offered only **Public** visibility because private-repository services are
+restricted on this account under GitHub trade controls.
 
-The repository was intentionally **not created**. Making the founding source
-public would violate the stealth decision.
+The founder then explicitly created `3mmaruto/qidmu-web` as a public repository
+and authorized the initial bootstrap to continue. This is a temporary exception
+to the private-repository decision, not a change to the target architecture.
 
-Resume only after one of these is true:
+Required follow-up:
 
-1. GitHub Support removes the restriction after an appeal or account review; or
-2. the founder explicitly supplies an eligible GitHub account or organization
-   that may own a private repository.
-
-Do not substitute a public repository.
+1. Convert the repository to **Private** as soon as GitHub enables that option.
+2. Until then, assume every pushed source file is publicly readable.
+3. Do not enable Pages or any deployment workflow.
 
 ## Decisions
 
@@ -51,7 +50,9 @@ Do not substitute a public repository.
 
 ## Remote bootstrap
 
-1. Create `3mmaruto/qidmu-web` as a private, empty repository.
+1. Create `3mmaruto/qidmu-web` as a private, empty repository. The founder
+   approved a temporary public exception on 2026-07-30 because GitHub did not
+   offer private repositories for the account.
 2. If GitHub requests OTP, 2FA, or credential confirmation, stop safely and ask
    the founder to complete it. Never request a secret in chat.
 3. Add exactly one local remote:

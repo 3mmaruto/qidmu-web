@@ -42,10 +42,10 @@ the same project as an enterprise-style multi-page presence.
 - Added a GitHub Actions CI workflow for Node 22, lint, and production build.
 - Added `ARCHITECTURE.md` and `GITHUB_HANDOFF.md`.
 - Dispatched a separate Codex bootstrap task against the shared workspace.
-  GitHub confirmed the connected account `3mmaruto` and that `qidmu-web` was
-  unused, but the account could create only public repositories because private
-  services were trade-restricted. No repository was created, no remote was
-  added, and no source was exposed.
+  GitHub confirmed the connected account `3mmaruto`; private repositories were
+  unavailable because of a trade-control restriction. The founder explicitly
+  created `3mmaruto/qidmu-web` as public and authorized the bootstrap to
+  continue as a temporary exception. Conversion to private remains required.
 - Removed the starter preview and unused starter dependency.
 - Build 02 lint passed.
 - Build 02 production build passed with `vinext build`.
@@ -63,10 +63,10 @@ the same project as an enterprise-style multi-page presence.
 
 ## Resume point
 
-1. Resolve the GitHub private-repository restriction through GitHub Support, or
-   choose an eligible private owner/organization.
-2. Resume the bootstrap task in `GITHUB_HANDOFF.md`; confirm the private remote
-   and its first CI run.
+1. Convert `3mmaruto/qidmu-web` from public to private as soon as GitHub enables
+   private repositories for the account.
+2. Confirm the remote and its first CI run, then apply safe repository settings
+   that do not block the solo founder.
 3. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
 4. Acquire the domain and canonical handles with the founder present.
 5. Add the first proof of capability before freezing the public launch build.
@@ -74,6 +74,6 @@ the same project as an enterprise-style multi-page presence.
 ## Not yet done
 
 - Nothing has been deployed or published.
-- No public GitHub repository exists for QIDMU.
+- The GitHub repository is temporarily public and must be converted to private.
 - No domain has been purchased.
 - The `qidmu.com` check appeared unregistered at the time of research, but this is neither a reservation nor legal trademark clearance.
