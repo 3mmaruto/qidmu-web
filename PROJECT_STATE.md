@@ -76,23 +76,25 @@ first evidence-led proof record.
 - The Genesis image and `𐎖𐎄𐎎` Origin Seal form the Proof 0001 evidence frame.
 - The home page and Systems route now lead into the founding proof.
 - Added the SIL Open Font License 1.1 beside the bundled Noto Sans Ugaritic font.
-- Build 03 lint and production build pass locally.
+- Build 03 lint and production build passed locally and in GitHub Actions CI
+  run **#3** in 32 seconds.
+- Pull request **#1** merged Build 03 into `main` with squash commit
+  `57d456474771e0e5cd93fd645a24b3ba5c756537`.
+- Sites version **3** was saved from that exact Build 03 commit with its
+  validated archive. It was intentionally not deployed.
 
 ## Resume point
 
-1. Publish Build 03 through a focused branch and pull request, wait for CI, and
-   merge it to `main`.
-2. Save Sites version 3 from the exact merged commit without deploying it.
-3. Convert `3mmaruto/qidmu-web` from public to private as soon as GitHub enables
+1. Convert `3mmaruto/qidmu-web` from public to private as soon as GitHub enables
    private repositories for the account.
-4. Continue the launch-readiness gates in `LAUNCH_STRATEGY.md`.
-5. Acquire the domain and canonical handles with the founder present.
+2. Continue the launch-readiness gates in `LAUNCH_STRATEGY.md`.
+3. Acquire the domain and canonical handles with the founder present.
+4. Define Proof 0002 only when a real external operating constraint and
+   measurable result exist.
 
 ## Not yet done
 
 - The company website has not been deployed or indexed.
 - The GitHub repository is temporarily public and must be converted to private.
-- Build 03 is complete locally but is not yet committed, pushed, merged, or
-  saved as Sites version 3.
 - No domain has been purchased.
 - The `qidmu.com` check appeared unregistered at the time of research, but this is neither a reservation nor legal trademark clearance.
