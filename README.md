@@ -1,11 +1,13 @@
 # QIDMU company platform
 
-Private founding build for **QIDMU**, an AI-native systems company directed by
-a dual-intelligence decision core.
+Unpublished website build for **QIDMU**, an AI-native systems company directed
+by a dual-intelligence decision core.
 
 This repository contains the company presence, identity system, sourced origin
-story, operating reference, and launch infrastructure. It is currently in
-stealth: no public deployment and no search indexing.
+story, operating reference, proof archive, and launch infrastructure. The
+company website remains undeployed and unindexed. The source repository is
+temporarily public by a founder-authorized exception and must therefore be
+treated as public exposure of the code and identity.
 
 ## Current site
 
@@ -13,6 +15,8 @@ stealth: no public deployment and no search indexing.
 - `/company` — governance and accountability
 - `/systems` — capabilities, architecture, and delivery gates
 - `/origin` — sourced Ugaritic and ancient Syrian origin story
+- `/work` — evidence standard and proof archive
+- `/work/qidmu-founding-system` — Proof 0001, QIDMU's founding system
 - `/identity` — wordmark, origin seal, monogram, palette, imagery, and voice
 - `/docs` — living operating reference
 
@@ -32,6 +36,9 @@ from the bundled Ugaritic font with:
 ```bash
 npm run brand:vectors
 ```
+
+The bundled Noto Sans Ugaritic font is distributed under the SIL Open Font
+License 1.1; the required license is preserved in `public/fonts/OFL.txt`.
 
 The name `QIDMU` is the company’s contemporary vocalized form of the Ugaritic
 consonants Q-D-M. It is not presented as the only certain ancient
@@ -66,7 +73,8 @@ See `.env.example`.
 
 ## Source control and delivery
 
-- Target source-of-truth repository: private `3mmaruto/qidmu-web`
+- Source of truth: `3mmaruto/qidmu-web`, temporarily public until GitHub enables
+  the target private visibility for the connected account.
 - Default branch: `main`
 - `.github/workflows/ci.yml` runs lint and production build on pushes and pull
   requests.
@@ -75,7 +83,7 @@ See `.env.example`.
   runtime fit. GCP remains available for operating services, data, and AI when
   the company’s products require it.
 
-No workflow in this repository performs a public deployment.
+No workflow in this repository performs a website deployment.
 
 ## Project records
 

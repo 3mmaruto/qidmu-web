@@ -1,7 +1,8 @@
 # QIDMU project state
 
 Initial savepoint created at `2026-07-26 17:39:42 +03:00`. Build 02 resumed in
-the same project as an enterprise-style multi-page presence.
+the same project as an enterprise-style multi-page presence. Build 03 adds the
+first evidence-led proof record.
 
 ## Locked decisions
 
@@ -64,18 +65,34 @@ the same project as an enterprise-style multi-page presence.
   `c7b822d6cdb4090d3158a2bc27739c6f04758f11`. It was intentionally not
   deployed.
 - `DIGITAL_PRESENCE.md` records the preliminary domain and handle map.
+- Build 03 adds `/work` as a deliberately small evidence archive and
+  `/work/qidmu-founding-system` as **Proof 0001**.
+- Proof 0001 treats QIDMU's formation as an internal founding proof, not a
+  customer case. It exposes the brief, verified build snapshot, source and CI
+  ledger, operating trace, decision corrections, artifact index, and explicit
+  proof boundary.
+- The website language now distinguishes **no website deployment** from the
+  public exposure created by the temporary public GitHub repository.
+- The Genesis image and `𐎖𐎄𐎎` Origin Seal form the Proof 0001 evidence frame.
+- The home page and Systems route now lead into the founding proof.
+- Added the SIL Open Font License 1.1 beside the bundled Noto Sans Ugaritic font.
+- Build 03 lint and production build pass locally.
 
 ## Resume point
 
-1. Convert `3mmaruto/qidmu-web` from public to private as soon as GitHub enables
+1. Publish Build 03 through a focused branch and pull request, wait for CI, and
+   merge it to `main`.
+2. Save Sites version 3 from the exact merged commit without deploying it.
+3. Convert `3mmaruto/qidmu-web` from public to private as soon as GitHub enables
    private repositories for the account.
-2. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
-3. Acquire the domain and canonical handles with the founder present.
-4. Add the first proof of capability before freezing the public launch build.
+4. Continue the launch-readiness gates in `LAUNCH_STRATEGY.md`.
+5. Acquire the domain and canonical handles with the founder present.
 
 ## Not yet done
 
-- Nothing has been deployed or published.
+- The company website has not been deployed or indexed.
 - The GitHub repository is temporarily public and must be converted to private.
+- Build 03 is complete locally but is not yet committed, pushed, merged, or
+  saved as Sites version 3.
 - No domain has been purchased.
 - The `qidmu.com` check appeared unregistered at the time of research, but this is neither a reservation nor legal trademark clearance.

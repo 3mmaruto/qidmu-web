@@ -16,6 +16,12 @@ const navigation = [
     ],
   },
   {
+    group: { en: "Evidence", ar: "الدليل" },
+    items: [
+      { href: "/work", index: "P1", en: "Work", ar: "الأعمال" },
+    ],
+  },
+  {
     group: { en: "Reference", ar: "المرجع" },
     items: [
       { href: "/identity", index: "04", en: "Identity", ar: "الهوية" },
@@ -31,8 +37,8 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const skipLabel = useCopy("Skip to content", "انتقل إلى المحتوى");
   const menuLabel = useCopy("Open navigation", "افتح قائمة التنقل");
   const closeLabel = useCopy("Close navigation", "أغلق قائمة التنقل");
-  const privateLabel = useCopy("Private build", "نسخة خاصة");
-  const statusLabel = useCopy("Not published", "غير منشورة");
+  const privateLabel = useCopy("Launch build", "نسخة الإطلاق");
+  const statusLabel = useCopy("Website not deployed", "الموقع غير منشور");
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -121,7 +127,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
             <span className="status-pulse" />
             <div>
               <strong>{privateLabel}</strong>
-              <small>{statusLabel} · BUILD 02</small>
+              <small>{statusLabel} · BUILD 03</small>
             </div>
           </div>
           <button
