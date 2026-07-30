@@ -46,6 +46,10 @@ the same project as an enterprise-style multi-page presence.
   unavailable because of a trade-control restriction. The founder explicitly
   created `3mmaruto/qidmu-web` as public and authorized the bootstrap to
   continue as a temporary exception. Conversion to private remains required.
+- Bootstrapped the complete local history to `origin/main`. GitHub Actions CI
+  passed, GitHub Pages remained disabled, merged head branches are deleted
+  automatically, and `main` is protected from force-push and deletion without
+  blocking normal solo-founder pushes.
 - Removed the starter preview and unused starter dependency.
 - Build 02 lint passed.
 - Build 02 production build passed with `vinext build`.
@@ -65,11 +69,9 @@ the same project as an enterprise-style multi-page presence.
 
 1. Convert `3mmaruto/qidmu-web` from public to private as soon as GitHub enables
    private repositories for the account.
-2. Confirm the remote and its first CI run, then apply safe repository settings
-   that do not block the solo founder.
-3. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
-4. Acquire the domain and canonical handles with the founder present.
-5. Add the first proof of capability before freezing the public launch build.
+2. Continue the private launch-readiness gates in `LAUNCH_STRATEGY.md`.
+3. Acquire the domain and canonical handles with the founder present.
+4. Add the first proof of capability before freezing the public launch build.
 
 ## Not yet done
 
