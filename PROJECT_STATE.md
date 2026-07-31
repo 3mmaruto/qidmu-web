@@ -2,7 +2,8 @@
 
 Initial savepoint created at `2026-07-26 17:39:42 +03:00`. Build 02 resumed in
 the same project as an enterprise-style multi-page presence. Build 03 adds the
-first evidence-led proof record.
+first evidence-led proof record. Build 04 adds the Human Continuum message and
+guarded, still-dormant production architecture for `qidmu.com`.
 
 ## Locked decisions
 
@@ -82,19 +83,34 @@ first evidence-led proof record.
   `57d456474771e0e5cd93fd645a24b3ba5c756537`.
 - Sites version **3** was saved from that exact Build 03 commit with its
   validated archive. It was intentionally not deployed.
+- `qidmu.com` was purchased through Cloudflare on 31 July 2026. No payment,
+  contact, or account details are recorded in this repository.
+- Added `/message` as a standalone Human Continuum experience with accessible
+  multilingual copy, a sourced Ugaritic literary moment, visible historical
+  boundaries, route metadata, and a restrained M1 side-rail entry.
+- Added a future GitHub Actions → Cloudflare Worker production path with a
+  no-route CI configuration, dormant exact-domain production configuration,
+  manual-only guarded workflow, dry-run checks, apex redirect, and launch /
+  verification / rollback runbook. Nothing was deployed or attached.
 
 ## Resume point
 
 1. Convert `3mmaruto/qidmu-web` from public to private as soon as GitHub enables
    private repositories for the account.
 2. Continue the launch-readiness gates in `LAUNCH_STRATEGY.md`.
-3. Acquire the domain and canonical handles with the founder present.
-4. Define Proof 0002 only when a real external operating constraint and
+3. Complete the founder-only Cloudflare and GitHub production-environment steps
+   in `CLOUDFLARE_LAUNCH_RUNBOOK.md` only when the public launch is authorized.
+4. Acquire canonical handles with the founder present.
+5. Define Proof 0002 only when a real external operating constraint and
    measurable result exist.
 
 ## Not yet done
 
 - The company website has not been deployed or indexed.
 - The GitHub repository is temporarily public and must be converted to private.
-- No domain has been purchased.
-- The `qidmu.com` check appeared unregistered at the time of research, but this is neither a reservation nor legal trademark clearance.
+- `qidmu.com` has been purchased, but it is not attached to this Worker and the
+  site is not public.
+- Cloudflare production credentials, the protected GitHub `production`
+  environment, custom-domain attachment, DNS changes, and the public-stage
+  release are intentionally not configured.
+- Domain ownership is not legal trademark clearance.

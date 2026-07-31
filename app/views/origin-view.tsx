@@ -137,6 +137,7 @@ const english = {
     "Historical claims on this page are kept separate from QIDMU’s interpretation. The generated artwork is identified as interpretation, never as archaeological evidence.",
   sourceNote:
     "Accuracy note: Ugarit is on Syria’s UNESCO Tentative List; it is not currently presented here as an inscribed World Heritage Site. Last reviewed 30 July 2026.",
+  messageNext: "Continue into the human continuum",
   next: "See how the origin becomes identity",
 };
 
@@ -204,6 +205,7 @@ const arabic = {
     "نفصل الادعاءات التاريخية في هذه الصفحة عن تأويل QIDMU. ونعرّف الصورة المولدة كتأويل بصري دائمًا، لا كدليل أثري.",
   sourceNote:
     "ملاحظة دقة: أوغاريت مدرجة على القائمة التمهيدية السورية لدى UNESCO، ولا نقدّمها هنا كموقع مسجل حاليًا على قائمة التراث العالمي. آخر مراجعة: 30 تموز 2026.",
+  messageNext: "تابع إلى الاستمرارية الإنسانية",
   next: "شاهد كيف يتحول الأصل إلى هوية",
 };
 
@@ -361,6 +363,7 @@ export function OriginView() {
         </div>
         <p className="source-note">{copy.sourceNote}</p>
         <div className="section-next-link">
+          <ArrowLink href="/message">{copy.messageNext}</ArrowLink>
           <ArrowLink href="/identity">{copy.next}</ArrowLink>
         </div>
       </section>

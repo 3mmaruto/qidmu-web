@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { headers } from "next/headers";
 import { LanguageProvider } from "./components/language";
 import { SiteShell } from "./components/site-shell";
+import { publicSiteUrl } from "./lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -26,14 +27,17 @@ export async function generateMetadata(): Promise<Metadata> {
     "localhost:3000";
   const protocol =
     requestHeaders.get("x-forwarded-proto") ??
-    (host.startsWith("localhost") || host.startsWith("127.0.0.1")
+    (host.startsWith("localhost") ||
+      host.startsWith("127.0.0.1") ||
+      host.startsWith("[::1]")
       ? "http"
       : "https");
-  const origin = `${protocol}://${host}`;
+  const requestOrigin = `${protocol}://${host}`;
   const isPublic = process.env.NEXT_PUBLIC_SITE_STAGE === "public";
+  const metadataOrigin = isPublic ? publicSiteUrl : requestOrigin;
 
   return {
-    metadataBase: new URL(origin),
+    metadataBase: new URL(metadataOrigin),
     title: {
       default: "QIDMU — Ahead, made real.",
       template: "%s — QIDMU",
@@ -50,13 +54,16 @@ export async function generateMetadata(): Promise<Metadata> {
     robots: isPublic
       ? { index: true, follow: true }
       : { index: false, follow: false, noarchive: true },
+    alternates: {
+      canonical: "/",
+    },
     openGraph: {
       title: "QIDMU — Ahead, made real.",
       description:
         "Two distinct intelligences. One decision core. One accountable company.",
       type: "website",
       siteName: "QIDMU",
-      url: origin,
+      url: metadataOrigin,
       images: [
         {
           url: "/og.png",

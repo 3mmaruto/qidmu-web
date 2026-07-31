@@ -1,5 +1,10 @@
 # QIDMU — Stealth to One Big Bang
 
+> Status update — 31 July 2026: `qidmu.com` was purchased through Cloudflare.
+> The domain is not attached to a Worker, no production DNS change has been
+> made for this application, and the website remains unpublished. Operational
+> launch steps are documented in `CLOUDFLARE_LAUNCH_RUNBOOK.md`.
+
 ## القرار
 
 نبني QIDMU في وضع **Launch Ready / Invisible**:

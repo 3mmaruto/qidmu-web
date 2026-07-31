@@ -6,7 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return [];
   }
 
-  const modified = new Date("2026-07-30T00:00:00+03:00");
+  const modified = new Date("2026-07-31T00:00:00+03:00");
 
   return siteRoutes.map((route) => ({
     url: `${publicSiteUrl}${route}`,
