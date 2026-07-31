@@ -1,8 +1,8 @@
 # QIDMU digital architecture
 
 Status: unpublished website build; source repository temporarily public
-Revision: 0.3
-Reviewed: 2026-07-30
+Revision: 0.4
+Reviewed: 2026-07-31
 
 ## Principle
 
@@ -22,6 +22,7 @@ genuinely independent product, runtime, audience, or publishing system.
 | `/company` | Definition and governance | Decision core and accountability |
 | `/systems` | Capability and delivery | Product, agents, cloud, business stack |
 | `/origin` | Historical and linguistic origin | Visible sources and fact/interpretation split |
+| `/message` | Human Continuum message | Multilingual contemporary interpretation and sourced Ugaritic literary moment |
 | `/work` | Evidence archive | Proof standard and indexed records |
 | `/work/qidmu-founding-system` | Proof 0001 | Founding decisions, verified artifacts, release controls, and claim boundaries |
 | `/identity` | Visual and verbal system | Wordmark, origin seal, monogram, palette, images |
@@ -62,6 +63,10 @@ SEO localization architecture.
 
 Keep the company authority consolidated at `qidmu.com`.
 
+`qidmu.com` was purchased through Cloudflare on 31 July 2026. Purchase does not
+mean launch: no custom domain is attached to a Worker, no production DNS change
+has been made for this application, and the website remains unpublished.
+
 | Destination | Initial location | Extract only when |
 | --- | --- | --- |
 | Company presence | `qidmu.com` | Never; this remains canonical |
@@ -87,6 +92,7 @@ The current build establishes:
 - visible sources for historical claims
 - `Organization` and `WebSite` structured data at public stage
 - `Article` data for `/origin`
+- `WebPage`, `Article`, and `BreadcrumbList` data for `/message`
 - `CollectionPage` data for `/work` and `Article` plus `BreadcrumbList` for
   Proof 0001 at public stage
 - `TechArticle` data for `/docs`
@@ -153,14 +159,23 @@ them.
 
 ## Runtime and source control
 
-- App runtime: Next-compatible Vinext build on the Sites/Cloudflare foundation.
+- App runtime: Next-compatible Vinext build targeting a Cloudflare Worker.
 - GitHub: source of truth, review, history, and CI.
 - Current GitHub visibility: public temporary exception; this is public source
   exposure even while the website remains undeployed.
-- Sites: private release candidates and, only when authorized, hosting.
+- Future production path: guarded GitHub Actions from protected `main` to a
+  Cloudflare Worker on `qidmu.com` and `www.qidmu.com`.
+- Production configuration: dormant `wrangler.production.jsonc`, selected only
+  when `QIDMU_RELEASE_TARGET=cloudflare-production` is explicit.
+- The default Wrangler configuration has no routes and exists only so CI and
+  local checks can package the Worker without publishing it.
+- Sites: existing private release candidates remain historical records; they
+  are not the production path for this Vinext application.
 - GCP: operating services, data, and AI workloads when business requirements
   justify them.
-- GitHub Pages: not the primary company runtime.
+- GitHub Pages: disabled and not part of the architecture.
 
-CI performs install, lint, and production build. Deployment remains a separate,
-manually authorized workflow after public-launch readiness.
+CI performs install, lint, build, Vinext validation, and a Wrangler dry-run.
+Deployment exists only as a workflow-dispatch release guarded by the exact
+`main` commit, an exact confirmation phrase, a protected production environment,
+and environment-scoped credentials. See `CLOUDFLARE_LAUNCH_RUNBOOK.md`.

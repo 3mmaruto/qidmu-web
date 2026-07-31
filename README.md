@@ -15,6 +15,7 @@ treated as public exposure of the code and identity.
 - `/company` — governance and accountability
 - `/systems` — capabilities, architecture, and delivery gates
 - `/origin` — sourced Ugaritic and ancient Syrian origin story
+- `/message` — the Human Continuum message, multilingual interpretation, and sourced literary record
 - `/work` — evidence standard and proof archive
 - `/work/qidmu-founding-system` — Proof 0001, QIDMU's founding system
 - `/identity` — wordmark, origin seal, monogram, palette, imagery, and voice
@@ -68,22 +69,30 @@ npm run build
 - `preview` — still `noindex`; any external preview must also be access-protected
 - `public` — indexable metadata, public robots policy, and sitemap
 
-Set `NEXT_PUBLIC_SITE_URL` to the owned canonical domain only at public launch.
-See `.env.example`.
+The public-stage canonical is pinned to `https://qidmu.com`; local and preview
+requests keep their own request origin and remain `noindex`. See `.env.example`.
 
 ## Source control and delivery
 
 - Source of truth: `3mmaruto/qidmu-web`, temporarily public until GitHub enables
   the target private visibility for the connected account.
 - Default branch: `main`
-- `.github/workflows/ci.yml` runs lint and production build on pushes and pull
-  requests.
-- GitHub Pages is intentionally not the primary hosting target.
-- Sites stores private release candidates; Cloudflare/Sites is the current
-  runtime fit. GCP remains available for operating services, data, and AI when
-  the company’s products require it.
+- `.github/workflows/ci.yml` runs lint, build, Vinext validation, and a local
+  Wrangler production-package dry-run on pushes and pull requests.
+- `.github/workflows/production.yml` is manual-only and fail-closed. It cannot
+  release without an exact `main` commit, the deliberate confirmation phrase,
+  a protected `production` environment, and environment-scoped Cloudflare
+  credentials that have not been created yet.
+- GitHub Pages remains disabled. GitHub is source control and CI/CD, not the
+  production host for this Vinext application.
+- The future production runtime is a Cloudflare Worker on the exact custom
+  domains `qidmu.com` and `www.qidmu.com`; the latter redirects permanently to
+  the apex. No Worker, custom domain, DNS record, or preview URL is live.
+- GCP remains available for operating services, data, and AI when the company’s
+  products require it.
 
-No workflow in this repository performs a website deployment.
+See `CLOUDFLARE_LAUNCH_RUNBOOK.md` before creating any production credential or
+running the manual release workflow.
 
 ## Project records
 
@@ -92,6 +101,7 @@ No workflow in this repository performs a website deployment.
 - `LAUNCH_STRATEGY.md` — stealth-to-launch gates
 - `DIGITAL_PRESENCE.md` — domain and handle map
 - `GITHUB_HANDOFF.md` — remote bootstrap instructions
+- `CLOUDFLARE_LAUNCH_RUNBOOK.md` — founder-controlled launch, verification, and rollback
 
 The linked Sites project ID is preserved in `.openai/hosting.json`. Do not
 create a second Sites project for this local site.

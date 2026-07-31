@@ -37,3 +37,14 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      - name: Check Vinext output
+        run: npm exec -- vinext check
+
+      - name: Dry-run the dormant production configuration
+        env:
+          QIDMU_RELEASE_TARGET: cloudflare-production
+          NEXT_PUBLIC_SITE_STAGE: public
+        run: |
+          npm run build
+          npm run cloudflare:production:dry-run

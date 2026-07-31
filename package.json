@@ -10,9 +10,11 @@
     "build": "vinext build",
     "start": "vinext start",
     "test": "npm run build",
-    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next --ignore-pattern .wrangler",
     "brand:vectors": "node scripts/generate-brand-vectors.mjs",
-    "db:generate": "drizzle-kit generate"
+    "db:generate": "drizzle-kit generate",
+    "cloudflare:production:dry-run": "node scripts/cloudflare-production-release.mjs --dry-run",
+    "cloudflare:production:deploy": "node scripts/cloudflare-production-release.mjs --deploy"
   },
   "dependencies": {
     "drizzle-orm": "0.45.2",

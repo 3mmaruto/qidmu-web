@@ -10,5 +10,4 @@ export const siteRoutes = [
   "/docs",
 ] as const;
 
-export const publicSiteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://qidmu.com";
+export const publicSiteUrl = "https://qidmu.com";
