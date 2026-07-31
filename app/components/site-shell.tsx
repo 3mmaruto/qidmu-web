@@ -13,6 +13,7 @@ const navigation = [
       { href: "/company", index: "01", en: "Company", ar: "الشركة" },
       { href: "/systems", index: "02", en: "Systems", ar: "الأنظمة" },
       { href: "/origin", index: "03", en: "Origin", ar: "الأصل" },
+      { href: "/message", index: "M1", en: "Message", ar: "الرسالة" },
     ],
   },
   {
